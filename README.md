@@ -1,7 +1,7 @@
 # c30- 学生端全自动签到工具
 
 [![Platform](https://img.shields.io/badge/Platform-Android-green.svg)](https://github.com/zmdyz2403080424/c30-)
-[![Environment](https://img.shields.io/badge/Env-MT%20Manager-orange.svg)](http://binmt.dzs.mobi/)
+[![Environment](https://img.shields.io/badge/Env-MT%20Manager-orange.svg)](https://mt2.cn/download/)
 
 一款基于 Shell 脚本开发的 **iclass30 (C30)** 课堂考勤自动化工具。专为学生端设计，支持多种复杂签到模式，并经过极速运行优化。
 
